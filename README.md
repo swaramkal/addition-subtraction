@@ -1,30 +1,24 @@
-# Addition Subtraction C Library
+# Addition Subtraction
 
-A simple reusable C library for addition and subtraction.
+A simple, portable, header-only C library.
 
-## Functions
-
-- addition(a, b)
-- subtraction(a, b)
-
-## Installation
-
-Clone the repository:
-
-    git clone YOUR_REPOSITORY_URL
-    cd addition-subtraction
-
-Build the library:
-
-    gcc -fPIC -shared -Iinclude src/addition_subtraction.c -o libaddition_subtraction.so
+## Features
+- Addition
+- Subtraction
+- No separate linking required
 
 ## Usage
 
-    #include <addition_subtraction.h>
+#include <stdio.h>
+#include <addition_subtraction.h>
 
-    int main()
-    {
-        int x = addition(10, 20);
-        int y = subtraction(10, 20);
-        return 0;
-    }
+int main()
+{
+    printf("%d\n", addition(20, 30));
+    printf("%d\n", subtraction(20, 30));
+    return 0;
+}
+
+## Compile
+
+gcc main.c -Iinclude -o test
